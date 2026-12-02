@@ -150,6 +150,13 @@ public class LinkedTypewriterBlockEntity extends SmartBlockEntity implements Men
      */
     public void disconnectUser() {
         if (!this.level.isClientSide) {
+
+            if (this.computerHandler != null) {
+                for (Integer key : this.pressedKeys) {
+                    this.computerHandler.queueEvent("key_up", key);
+                }
+            }
+
             this.pressedKeys.clear();
             this.entryMap.deactivateAll();
             this.setChanged();
