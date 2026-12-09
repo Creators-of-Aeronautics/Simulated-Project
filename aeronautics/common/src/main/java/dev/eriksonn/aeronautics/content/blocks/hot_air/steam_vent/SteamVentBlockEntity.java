@@ -58,7 +58,7 @@ public class SteamVentBlockEntity extends SmartBlockEntity implements BlockEntit
     private static final String VALUE_FORMAT = "%s m³";
     public int signalStrength = 0;
     public int rawSignalStrength = 0;
-    protected ScrollValueBehaviour steamAmountBehaviour;
+    public ScrollValueBehaviour steamAmountBehaviour;
     private GasEmitterRenderHandler renderHandler;
     private Balloon currentBalloon;
     private ClientBalloonInfo clientBalloonInfo;
