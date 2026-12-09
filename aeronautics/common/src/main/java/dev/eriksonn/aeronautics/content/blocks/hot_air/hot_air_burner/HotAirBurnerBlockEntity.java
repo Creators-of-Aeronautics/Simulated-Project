@@ -48,7 +48,7 @@ public class HotAirBurnerBlockEntity extends SmartBlockEntity
     protected ClientBalloonInfo clientBalloonInfo;
     protected boolean powered;
     protected int signalStrength;
-    protected ScrollValueBehaviour hotAirAmountBehaviour;
+    public ScrollValueBehaviour hotAirAmountBehaviour;
     protected double lastRenderTime;
     protected double renderTime;
     protected LerpedFloat intensity = LerpedFloat.linear();
